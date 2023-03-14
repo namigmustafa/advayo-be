@@ -1,0 +1,44 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33205.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "YouforceTalent.Data", "YouforceTalent.Data\YouforceTalent.Data.csproj", "{FFBABAE3-B1C5-43D7-8D8F-37DA7DE93E3D}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "YouforceTalent.Application", "YouforceTalent.Application\YouforceTalent.Application.csproj", "{94BFCE9F-0A5D-4574-A880-62E7206A2F3C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "YouforceTalent.API", "YouforceTalent.Api\YouforceTalent.API.csproj", "{0DD3DBCF-19DB-4D0F-ABEF-3CFFA9CE91F4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{B3F086AF-A7CE-4A31-8402-CB56F687D1CC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FFBABAE3-B1C5-43D7-8D8F-37DA7DE93E3D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FFBABAE3-B1C5-43D7-8D8F-37DA7DE93E3D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FFBABAE3-B1C5-43D7-8D8F-37DA7DE93E3D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FFBABAE3-B1C5-43D7-8D8F-37DA7DE93E3D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{94BFCE9F-0A5D-4574-A880-62E7206A2F3C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{94BFCE9F-0A5D-4574-A880-62E7206A2F3C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{94BFCE9F-0A5D-4574-A880-62E7206A2F3C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{94BFCE9F-0A5D-4574-A880-62E7206A2F3C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0DD3DBCF-19DB-4D0F-ABEF-3CFFA9CE91F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0DD3DBCF-19DB-4D0F-ABEF-3CFFA9CE91F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0DD3DBCF-19DB-4D0F-ABEF-3CFFA9CE91F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0DD3DBCF-19DB-4D0F-ABEF-3CFFA9CE91F4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{FFBABAE3-B1C5-43D7-8D8F-37DA7DE93E3D} = {B3F086AF-A7CE-4A31-8402-CB56F687D1CC}
+		{94BFCE9F-0A5D-4574-A880-62E7206A2F3C} = {B3F086AF-A7CE-4A31-8402-CB56F687D1CC}
+		{0DD3DBCF-19DB-4D0F-ABEF-3CFFA9CE91F4} = {B3F086AF-A7CE-4A31-8402-CB56F687D1CC}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4DBC3719-F5A6-41FA-8EB3-CDA6BE24EFA7}
+	EndGlobalSection
+EndGlobal
