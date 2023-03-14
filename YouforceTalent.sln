@@ -11,6 +11,8 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "YouforceTalent.API", "Youfo
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{B3F086AF-A7CE-4A31-8402-CB56F687D1CC}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YouforceTalent.MasterData", "YouforceTalent.MasterData\YouforceTalent.MasterData.csproj", "{55FC9EEB-4119-4ABD-A06C-96C88E032FFE}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -29,6 +31,10 @@ Global
 		{0DD3DBCF-19DB-4D0F-ABEF-3CFFA9CE91F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{0DD3DBCF-19DB-4D0F-ABEF-3CFFA9CE91F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{0DD3DBCF-19DB-4D0F-ABEF-3CFFA9CE91F4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{55FC9EEB-4119-4ABD-A06C-96C88E032FFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{55FC9EEB-4119-4ABD-A06C-96C88E032FFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{55FC9EEB-4119-4ABD-A06C-96C88E032FFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{55FC9EEB-4119-4ABD-A06C-96C88E032FFE}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -37,6 +43,7 @@ Global
 		{FFBABAE3-B1C5-43D7-8D8F-37DA7DE93E3D} = {B3F086AF-A7CE-4A31-8402-CB56F687D1CC}
 		{94BFCE9F-0A5D-4574-A880-62E7206A2F3C} = {B3F086AF-A7CE-4A31-8402-CB56F687D1CC}
 		{0DD3DBCF-19DB-4D0F-ABEF-3CFFA9CE91F4} = {B3F086AF-A7CE-4A31-8402-CB56F687D1CC}
+		{55FC9EEB-4119-4ABD-A06C-96C88E032FFE} = {B3F086AF-A7CE-4A31-8402-CB56F687D1CC}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {4DBC3719-F5A6-41FA-8EB3-CDA6BE24EFA7}
