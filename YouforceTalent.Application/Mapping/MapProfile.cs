@@ -1,6 +1,6 @@
 ﻿using AutoMapper;
 using YouforceTalent.Application.Dtos;
-using YouforceTalent.Data.Entities;
+using YouforceTalent.TenantData.Entities;
 
 namespace YouforceTalent.Application.Mapping;
 

@@ -1,17 +1,17 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using System.Linq.Expressions;
 using YouforceTalent.Application.Interfaces.Services;
-using YouforceTalent.Data.Interfaces.Repositories;
-using YouforceTalent.Data.Interfaces.UnitOfWorks;
+using YouforceTalent.TenantData.Interfaces.Repositories;
+using YouforceTalent.TenantData.Interfaces.UnitOfWorks;
 
 namespace YouforceTalent.Application.Services;
 
-public class Service<T> : IService<T> where T : class
+public class TenantService<T> : ITenantService<T> where T : class
 {
-    private readonly IGenericRepository<T> _repository;
-    private readonly IUnitOfWork _unitOfWork;
+    private readonly ITenantGenericRepository<T> _repository;
+    private readonly ITenantUnitOfWork _unitOfWork;
 
-    public Service(IGenericRepository<T> repository, IUnitOfWork unitOfWork)
+    public TenantService(ITenantGenericRepository<T> repository, ITenantUnitOfWork unitOfWork)
     {
         _repository = repository;
         _unitOfWork = unitOfWork;

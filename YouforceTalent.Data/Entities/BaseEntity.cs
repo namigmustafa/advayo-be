@@ -1,4 +1,4 @@
-﻿namespace YouforceTalent.Data.Entities;
+﻿namespace YouforceTalent.TenantData.Entities;
 
 public abstract class BaseEntity
 {

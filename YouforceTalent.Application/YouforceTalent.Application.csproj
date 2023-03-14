@@ -12,6 +12,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\YouforceTalent.Data\YouforceTalent.TenantData.csproj" />
+    <ProjectReference Include="..\YouforceTalent.MasterData\YouforceTalent.MasterData.csproj" />
   </ItemGroup>
 
 </Project>

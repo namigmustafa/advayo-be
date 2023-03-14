@@ -1,8 +1,8 @@
 ﻿using System.Linq.Expressions;
 
-namespace YouforceTalent.Data.Interfaces.Repositories;
+namespace YouforceTalent.TenantData.Interfaces.Repositories;
 
-public interface IGenericRepository<T> where T : class
+public interface ITenantGenericRepository<T> where T : class
 {
     Task<T> GetByIdAsync(int id);
     IQueryable<T> GetAll();

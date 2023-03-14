@@ -1,8 +1,8 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
-using YouforceTalent.Data.Entities;
+using YouforceTalent.TenantData.Entities;
 
-namespace YouforceTalent.Data.EntityConfigurations;
+namespace YouforceTalent.TenantData.EntityConfigurations;
 
 public class EmployeeConfiguration : IEntityTypeConfiguration<Employee>
 {

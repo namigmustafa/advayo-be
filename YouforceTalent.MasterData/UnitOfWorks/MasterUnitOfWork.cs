@@ -3,10 +3,10 @@ using YouforceTalent.MasterData.Interfaces.UnitOfWorks;
 
 namespace YouforceTalent.MasterData.UnitOfWorks;
 
-internal class UnitOfWork : IUnitOfWork
+internal class MasterUnitOfWork : IMasterUnitOfWork
 {
     private readonly MasterDbContext _context;
-    public UnitOfWork(MasterDbContext context)
+    public MasterUnitOfWork(MasterDbContext context)
     {
         _context = context;
     }

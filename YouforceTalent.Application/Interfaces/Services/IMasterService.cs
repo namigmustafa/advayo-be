@@ -2,7 +2,7 @@
 
 namespace YouforceTalent.Application.Interfaces.Services;
 
-public interface IService<T> where T : class
+public interface IMasterService<T> where T : class
 {
     Task<T> GetByIdAsync(int id);
     Task<IEnumerable<T>> GetAllAsync();

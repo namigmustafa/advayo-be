@@ -1,7 +1,7 @@
 ﻿using System.Linq.Expressions;
 
 namespace YouforceTalent.MasterData.Interfaces.Repositories;
-internal interface IGenericRepository<T> where T : class
+public interface IMasterGenericRepository<T> where T : class
 {
     Task<T> GetByIdAsync(int id);
     IQueryable<T> GetAll();

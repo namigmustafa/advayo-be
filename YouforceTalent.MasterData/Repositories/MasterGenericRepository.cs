@@ -1,17 +1,17 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using System.Linq.Expressions;
-using YouforceTalent.Data.AppDbContext;
-using YouforceTalent.Data.Interfaces.Repositories;
+using YouforceTalent.MasterData.AppDbContext;
+using YouforceTalent.MasterData.Interfaces.Repositories;
 
-namespace YouforceTalent.Data.Repositoris;
+namespace YouforceTalent.MasterData.Repositories;
 
-public class GenericRepository<T> : IGenericRepository<T> where T : class
+public class MasterGenericRepository<T> : IMasterGenericRepository<T> where T : class
 {
-    protected readonly TenantDbContext _context;
+    protected readonly MasterDbContext _context;
     private readonly DbSet<T> _dbSet;
 
 
-    public GenericRepository(TenantDbContext context)
+    public MasterGenericRepository(MasterDbContext context)
     {
         _context = context;
         _dbSet = _context.Set<T>();

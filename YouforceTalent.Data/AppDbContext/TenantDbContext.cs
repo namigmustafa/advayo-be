@@ -1,8 +1,8 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using System.Reflection;
-using YouforceTalent.Data.Entities;
+using YouforceTalent.TenantData.Entities;
 
-namespace YouforceTalent.Data.AppDbContext;
+namespace YouforceTalent.TenantData.AppDbContext;
 
 public class TenantDbContext : DbContext
 {

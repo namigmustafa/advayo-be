@@ -1,6 +1,6 @@
 ﻿namespace YouforceTalent.MasterData.Interfaces.UnitOfWorks;
 
-public interface IUnitOfWork
+public interface IMasterUnitOfWork
 {
     Task CommitAsync();
     void Commit();
