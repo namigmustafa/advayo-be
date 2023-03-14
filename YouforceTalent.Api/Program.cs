@@ -21,7 +21,7 @@ builder.Services.AddScoped(typeof(IGenericRepository<>), typeof(GenericRepositor
 builder.Services.AddScoped(typeof(IService<>), typeof(Service<>));
 builder.Services.AddAutoMapper(typeof(MapProfile));
 
-builder.Services.AddDbContext<MasterDbContext>(option =>
+builder.Services.AddDbContext<TenantDbContext>(option =>
 {
     option.UseSqlServer(builder.Configuration.GetConnectionString("MasterDbConnection"), x =>
     {
@@ -37,7 +37,7 @@ if(app.Environment.IsDevelopment())
     app.UseSwaggerUI();
 }
 
-app.UseHealthChecks("/api/ytalive", new HealthCheckOptions
+app.UseHealthChecks("/api/youforce-talent-alive", new HealthCheckOptions
 {
     ResponseWriter = async (context, report) =>
     {

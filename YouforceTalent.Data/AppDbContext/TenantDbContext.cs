@@ -4,9 +4,9 @@ using YouforceTalent.Data.Entities;
 
 namespace YouforceTalent.Data.AppDbContext;
 
-public class MasterDbContext : DbContext
+public class TenantDbContext : DbContext
 {
-    public MasterDbContext(DbContextOptions<MasterDbContext> contextOptions) : base(contextOptions) { }
+    public TenantDbContext(DbContextOptions<TenantDbContext> contextOptions) : base(contextOptions) { }
 
     public DbSet<Employee> Employees { get; set; }
 

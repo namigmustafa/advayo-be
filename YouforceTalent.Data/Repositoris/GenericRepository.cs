@@ -7,11 +7,11 @@ namespace YouforceTalent.Data.Repositoris;
 
 public class GenericRepository<T> : IGenericRepository<T> where T : class
 {
-    protected readonly MasterDbContext _context;
+    protected readonly TenantDbContext _context;
     private readonly DbSet<T> _dbSet;
 
 
-    public GenericRepository(MasterDbContext context)
+    public GenericRepository(TenantDbContext context)
     {
         _context = context;
         _dbSet = _context.Set<T>();

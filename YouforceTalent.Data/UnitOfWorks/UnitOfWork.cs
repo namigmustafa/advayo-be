@@ -5,8 +5,8 @@ namespace YouforceTalent.Data.UnitOfWorks;
 
 public class UnitOfWork : IUnitOfWork
 {
-    private readonly MasterDbContext _context;
-    public UnitOfWork(MasterDbContext context)
+    private readonly TenantDbContext _context;
+    public UnitOfWork(TenantDbContext context)
     {
         _context = context;
     }

@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.4.33205.214
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "YouforceTalent.Data", "YouforceTalent.Data\YouforceTalent.Data.csproj", "{FFBABAE3-B1C5-43D7-8D8F-37DA7DE93E3D}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "YouforceTalent.TenantData", "YouforceTalent.Data\YouforceTalent.TenantData.csproj", "{FFBABAE3-B1C5-43D7-8D8F-37DA7DE93E3D}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "YouforceTalent.Application", "YouforceTalent.Application\YouforceTalent.Application.csproj", "{94BFCE9F-0A5D-4574-A880-62E7206A2F3C}"
 EndProject
