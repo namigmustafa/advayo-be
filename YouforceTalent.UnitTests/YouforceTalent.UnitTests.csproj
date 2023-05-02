@@ -22,7 +22,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="ApplicationTests\Services\" />
     <Folder Include="TenantDataTests\" />
   </ItemGroup>
 
