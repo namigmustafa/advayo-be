@@ -3,7 +3,7 @@ using YouforceTalent.MasterData.Interfaces.UnitOfWorks;
 
 namespace YouforceTalent.MasterData.UnitOfWorks;
 
-internal class MasterUnitOfWork : IMasterUnitOfWork
+public class MasterUnitOfWork : IMasterUnitOfWork
 {
     private readonly MasterDbContext _context;
     public MasterUnitOfWork(MasterDbContext context)

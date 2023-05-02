@@ -10,7 +10,6 @@ public class TenantGenericRepository<T> : ITenantGenericRepository<T> where T : 
     protected readonly TenantDbContext _context;
     private readonly DbSet<T> _dbSet;
 
-
     public TenantGenericRepository(TenantDbContext context)
     {
         _context = context;
@@ -32,9 +31,9 @@ public class TenantGenericRepository<T> : ITenantGenericRepository<T> where T : 
         return await _dbSet.AnyAsync(expression);
     }
 
-    public IQueryable<T> GetAll()
+    public async Task<IEnumerable<T>> GetAll()
     {
-        return _dbSet.AsNoTracking().AsQueryable();
+        return await _dbSet.AsNoTracking().ToArrayAsync();
     }
 
     public async Task<T> GetByIdAsync(int id)
@@ -57,7 +56,7 @@ public class TenantGenericRepository<T> : ITenantGenericRepository<T> where T : 
         _dbSet.Update(entity);
     }
 
-    public IQueryable<T> Where(Expression<Func<T, bool>> expression)
+    internal IQueryable<T> Select(Expression<Func<T, bool>> expression)
     {
         return _dbSet.Where(expression);
     }

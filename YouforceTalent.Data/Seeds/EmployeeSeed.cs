@@ -10,6 +10,7 @@ public class EmployeeSeed : IEntityTypeConfiguration<Employee>
     {
         builder.HasData(new Employee
         {
+            Id= 1,
             Name = "Micha",
         });
     }

@@ -5,8 +5,8 @@ namespace YouforceTalent.TenantData.Interfaces.Repositories;
 public interface ITenantGenericRepository<T> where T : class
 {
     Task<T> GetByIdAsync(int id);
-    IQueryable<T> GetAll();
-    IQueryable<T> Where(Expression<Func<T, bool>> expression);
+    Task<IEnumerable<T>> GetAll();
+    IQueryable<T> Select(Expression<Func<T, bool>> expression);
     Task<bool> AnyAsync(Expression<Func<T, bool>> expression);
     Task AddAsync(T entity);
     Task AddRangeAsync(IEnumerable<T> entities);

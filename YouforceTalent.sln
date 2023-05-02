@@ -11,7 +11,13 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "YouforceTalent.API", "Youfo
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{B3F086AF-A7CE-4A31-8402-CB56F687D1CC}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YouforceTalent.MasterData", "YouforceTalent.MasterData\YouforceTalent.MasterData.csproj", "{55FC9EEB-4119-4ABD-A06C-96C88E032FFE}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "YouforceTalent.MasterData", "YouforceTalent.MasterData\YouforceTalent.MasterData.csproj", "{55FC9EEB-4119-4ABD-A06C-96C88E032FFE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{438297A7-BF3B-4C74-B742-2C1BD5DEF612}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "deployment", "deployment", "{9EC6B08C-3EF2-4CAB-AE7D-B35BC68B0F3E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YouforceTalent.UnitTests", "YouforceTalent.UnitTests\YouforceTalent.UnitTests.csproj", "{3895AD60-C822-497D-A8D9-CAE6F5A4F493}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -35,6 +41,10 @@ Global
 		{55FC9EEB-4119-4ABD-A06C-96C88E032FFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{55FC9EEB-4119-4ABD-A06C-96C88E032FFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{55FC9EEB-4119-4ABD-A06C-96C88E032FFE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3895AD60-C822-497D-A8D9-CAE6F5A4F493}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3895AD60-C822-497D-A8D9-CAE6F5A4F493}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3895AD60-C822-497D-A8D9-CAE6F5A4F493}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3895AD60-C822-497D-A8D9-CAE6F5A4F493}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -44,6 +54,7 @@ Global
 		{94BFCE9F-0A5D-4574-A880-62E7206A2F3C} = {B3F086AF-A7CE-4A31-8402-CB56F687D1CC}
 		{0DD3DBCF-19DB-4D0F-ABEF-3CFFA9CE91F4} = {B3F086AF-A7CE-4A31-8402-CB56F687D1CC}
 		{55FC9EEB-4119-4ABD-A06C-96C88E032FFE} = {B3F086AF-A7CE-4A31-8402-CB56F687D1CC}
+		{3895AD60-C822-497D-A8D9-CAE6F5A4F493} = {438297A7-BF3B-4C74-B742-2C1BD5DEF612}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {4DBC3719-F5A6-41FA-8EB3-CDA6BE24EFA7}
